@@ -12,6 +12,7 @@
 | **ספוט-דוס** למק | 3.8.2 | [⬇️ ZIP](https://github.com/mh0774020798-droid/apps/releases/download/spotdos/SpotDos-macOS-3.8.2.zip) |
 | **עוזר אופליין** לאנדרואיד | 1.0.2 | [⬇️ APK](https://github.com/mh0774020798-droid/apps/releases/download/offline-assistant/OfflineAssistant.apk) |
 | **מסך מפוצל** לאנדרואיד | 1.0.0 | [⬇️ APK](https://github.com/mh0774020798-droid/apps/releases/download/split-pair/SplitPair.apk) |
+| **ניטור גלישה** לווינדוס | 1.0.0 | [⬇️ EXE](https://github.com/mh0774020798-droid/apps/releases/download/net-monitor/NetMonitor-1.0.0.exe) |
 
 עוזר אופליין ומסך מפוצל הן גרסאות בדיקה (debug).
 
